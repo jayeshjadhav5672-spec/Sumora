@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+.env
+dummy.pdf
+test.py
+test2.py
+test3.py
+output.txt
+error.txt
+fetch_models.py
+list_models.py
+models.json
+test_upload.pdf
