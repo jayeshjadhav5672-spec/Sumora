@@ -44,15 +44,11 @@ export default function HomePage() {
         </div>
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-16 text-center">
-          {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-8 text-sm font-medium border bg-gradient-to-r from-blue-500/10 to-purple-500/10 border-blue-500/20 text-blue-500">
-            <Zap className="w-4 h-4" />
-            Powered by Claude AI
-          </div>
+
 
           {/* Title */}
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight mb-6">
-            <span className="gradient-text">SmartPDF</span>
+            <span className="gradient-text">Sumora</span>
             <br />
             <span className={darkMode ? 'text-gray-200' : 'text-gray-800'}>
               AI Study Companion

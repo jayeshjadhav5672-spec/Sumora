@@ -10,7 +10,7 @@ import google.generativeai as genai
 
 load_dotenv(override=True)
 
-app = FastAPI(title="SmartPDF API", version="1.0.0")
+app = FastAPI(title="Sumora API", version="1.0.0")
 
 # CORS
 app.add_middleware(

@@ -1,4 +1,4 @@
-# SmartPDF - AI Study Companion
+# Sumora - AI Study Companion
 
 An AI-powered PDF summarisation web application that helps you understand documents faster with summaries, chatbot, MCQs, and key point extraction.
 

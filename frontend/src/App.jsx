@@ -11,12 +11,12 @@ export const ThemeContext = createContext()
 
 function App() {
   const [darkMode, setDarkMode] = useState(() => {
-    const saved = localStorage.getItem('smartpdf-theme')
+    const saved = localStorage.getItem('sumora-theme')
     return saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
   })
 
   useEffect(() => {
-    localStorage.setItem('smartpdf-theme', darkMode ? 'dark' : 'light')
+    localStorage.setItem('sumora-theme', darkMode ? 'dark' : 'light')
     if (darkMode) {
       document.documentElement.classList.add('dark')
     } else {

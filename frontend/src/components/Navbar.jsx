@@ -22,7 +22,7 @@ export default function Navbar() {
             <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center shadow-lg shadow-blue-500/25 group-hover:shadow-blue-500/40 transition-shadow">
               <FileText className="w-5 h-5 text-white" />
             </div>
-            <span className="text-xl font-bold gradient-text">SmartPDF</span>
+            <span className="text-xl font-bold gradient-text">Sumora</span>
           </Link>
 
           {/* Nav links + theme toggle */}
